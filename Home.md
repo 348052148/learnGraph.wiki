@@ -4,7 +4,7 @@
 3. [编程思想](https://github.com/348052148/learnGraph/wiki/%E4%B8%89%EF%BC%8C%E7%BC%96%E7%A8%8B%E6%80%9D%E6%83%B3)
 4. [并发编程](https://github.com/348052148/learnGraph/wiki/%E5%9B%9B%EF%BC%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B)
 5. [设计模式](https://github.com/348052148/learnGraph/wiki/%E4%BA%94%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F)
-6. 软件架构 - 系统层面 - 软件层面
+6. [软件架构](https://github.com/348052148/learnGraph/wiki/%E5%85%AD%EF%BC%8C%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84)
 7. 框架模式
 8. 数学
 9. 网络协议
