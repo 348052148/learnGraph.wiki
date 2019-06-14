@@ -1,6 +1,6 @@
 总览
 1. [编程语言](https://github.com/348052148/learnGraph/wiki/%E4%B8%80%EF%BC%8C%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80)
-2. 数据结构与算法
+2. [数据结构与算法](https://github.com/348052148/learnGraph/wiki/%E4%BA%8C%EF%BC%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95)
 3. 编程思想- 命令式脚本 - 面向对象编程 - 函数式编程
 4. 并发编程 - 模型
 5. 设计模式
